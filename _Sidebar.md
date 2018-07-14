@@ -1,3 +1,5 @@
+## [Home](https://github.com/jocafamaka/nagmapReborn/wiki/)
+
 ## EN-US
 * [How to request support?](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-request-support%3F)
 * [Can I use NagMap Reborn without an API key?](https://github.com/jocafamaka/nagmapReborn/wiki/Can-I-use-NagMap-Reborn-without-an-API-key%3F)
