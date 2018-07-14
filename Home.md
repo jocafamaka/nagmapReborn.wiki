@@ -1,3 +1,4 @@
+# NagMap Reborn FAQ
 ## EN-US
 On this page I'll be adding all the common doubts and solutions.
 
