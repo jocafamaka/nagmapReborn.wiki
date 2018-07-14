@@ -2,7 +2,7 @@
 On this page I'll be adding all the common doubts and solutions.
 
 * [How to request support?](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-request-support%3F)
-* [Minimum operating requirements?](LINK)
+* [Can I use NagMap Reborn without an API key?](https://github.com/jocafamaka/nagmapReborn/wiki/Can-I-use-NagMap-Reborn-without-an-API-key%3F)
 
 
 
