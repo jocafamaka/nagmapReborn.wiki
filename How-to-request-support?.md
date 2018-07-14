@@ -26,6 +26,9 @@ This way the support process becomes faster.
 
 The Debug Info page was created specifically to help identify issues and improve support, and its use is essential.
 
+## Disclaimer
+Data received in support requests will never be shared or disclosed. Only questions and problems will be used to feed the NagMap Reborn Knowledge Base (FAQ). Feel free to edit or hide any information that you feel is confidential.
+
 ***
 
 _João Carlos._
