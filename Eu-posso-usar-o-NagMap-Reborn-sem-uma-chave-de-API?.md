@@ -11,3 +11,5 @@ $nagMapR_Mapkey
 ***
 
 _João Carlos._
+
+[See here](https://github.com/jocafamaka/nagmapReborn/wiki/Can-I-use-NagMap-Reborn-without-an-API-key%3F) in English.
