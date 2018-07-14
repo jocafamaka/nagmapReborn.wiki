@@ -32,3 +32,5 @@ Data received in support requests will never be shared or disclosed. Only questi
 ***
 
 _João Carlos._
+
+[Veja aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Como-solicitar-suporte%3F) em Português.
