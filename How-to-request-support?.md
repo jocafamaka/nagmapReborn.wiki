@@ -1,5 +1,3 @@
-# How to request support?
-
 Before requesting support, you must follow these steps:
 
 ### **1 -** In the configuration file set this option:
