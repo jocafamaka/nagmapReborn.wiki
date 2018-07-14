@@ -25,7 +25,7 @@ Dessa forma o processo de suporte é bem mais rápido.
 A página DebugInfo foi criada especificamente para ajudar a identificar problemas e melhorar o suporte, seu uso é indispensável.
 
 ## Informações legais
-Os dados recebido nas solicitações de suporte jamais serão compartilhados ou divulgados. Somente as dúvidas e problemas serão utilizados para alimentar a base de conhecimento do NagMap Reborn (FAQ). Se sinta livre para editar ou ocultar qualquer informação que considere confidencial.
+Os dados recebidos nas solicitações de suporte jamais serão compartilhados ou divulgados. Somente as dúvidas e problemas serão utilizados para alimentar a base de conhecimento do NagMap Reborn (FAQ). Se sinta livre para editar ou ocultar qualquer informação que considere confidencial.
 
 ***
 
