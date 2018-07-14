@@ -6,7 +6,7 @@ On this page I'll be adding all the common doubts and solutions.
 
 **More will be added according to the doubts received**
 
-###  PB-BR
+###  PT-BR
 Nessa página estarei adicionando todas as dúvidas comuns e suas soluções.
 
 * [Como solicitar suporte?](https://github.com/jocafamaka/nagmapReborn/wiki/Como-solicitar-suporte%3F)
