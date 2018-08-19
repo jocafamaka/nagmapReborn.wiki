@@ -11,4 +11,4 @@ Sendo assim a migração para outra API é **inviável**.
 
 _João Carlos._
 
-[See here](https://github.com/jocafamaka/nagmapReborn/wiki/Can-I-use-NagMap-Reborn-without-an-API-key%3F) in English.
+[See here](https://github.com/jocafamaka/nagmapReborn/wiki/Can-I-use-another-API-in-NagMap-Reborn%3F) in English.
