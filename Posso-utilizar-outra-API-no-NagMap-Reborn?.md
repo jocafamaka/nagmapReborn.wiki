@@ -1,11 +1,11 @@
 
-**Não.**
+**Sim.**
 
-Toda a estrtura do NagMap Reborn foi criada com base no funcionamento da API do Google Maps, para efetuar essa mudança seria necessario literalmente refazer o NagMap Reborn.
+Existe uma versão adaptada: [NagMap Reborn Leaflet](https://github.com/jocafamaka/nagmapReborn-leaflet).
 
-As funções do NagMap Reborn trabalham de forma integrada com as funções da API, desde a representação dos hosts as animações e funcionalidades de atualização.
+Essa versão utiliza a biblioteca Leaflet em conjunto com o OpenStreetMap ao invés da API do Google Maps.
 
-Sendo assim a migração para outra API é **inviável**.
+Vale mencionar que esse versão ainda está em fase experimental e não é recomendado o uso em produção ainda.
 
 ***
 
