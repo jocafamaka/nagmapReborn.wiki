@@ -1,10 +1,10 @@
-**No.**
+**Yes.**
 
-All of NagMap Reborn's strings were created based on how the Maps API works, to make that change it would be necessary to literally redo the NagMap Reborn.
+There is an adapted version: [NagMap Reborn Leaflet](https://github.com/jocafamaka/nagmapReborn-leaflet).
 
-The functions of NagMap Reborn work in an integrated way with the functions of the API, from the representation of hosts to the animations and update functionalities.
+This version uses the Leaflet library in conjunction with OpenStreetMap instead of the Google Maps API.
 
-Therefore, migration to another API is **not feasible.**
+It is worth mentioning that it is still in experimental phase and not recommended for use in production yet.
 
 ***
 
