@@ -1,7 +1,7 @@
 
 **Sim.**
 
-Existe uma versão em desenvolvimento: [NagMap Reborn 1.6.0-alpha](https://github.com/jocafamaka/nagmapReborn/tree/leaflet).
+Existe uma versão em desenvolvimento: [1.6.0-alpha](https://github.com/jocafamaka/nagmapReborn/tree/leaflet).
 
 Essa versão permite escolhe entre usar a biblioteca Leaflet em conjunto com o OpenStreetMap ou a API do Google Maps.
 
