@@ -1,7 +1,7 @@
 
 **Sim.**
 
-Existe uma versão adaptada: [NagMap Reborn Leaflet](https://github.com/jocafamaka/nagmapReborn-leaflet).
+Existe uma versão adaptada: [NagMap Reborn Leaflet](https://github.com/jocafamaka/nagmapReborn/leaflet).
 
 Essa versão utiliza a biblioteca Leaflet em conjunto com o OpenStreetMap ao invés da API do Google Maps.
 
