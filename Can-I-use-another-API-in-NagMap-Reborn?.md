@@ -1,6 +1,6 @@
 **Yes.**
 
-There is an adapted version: [NagMap Reborn Leaflet](https://github.com/jocafamaka/nagmapReborn-leaflet).
+There is an adapted version: [NagMap Reborn Leaflet](https://github.com/jocafamaka/nagmapReborn/leaflet).
 
 This version uses the Leaflet library in conjunction with OpenStreetMap instead of the Google Maps API.
 
