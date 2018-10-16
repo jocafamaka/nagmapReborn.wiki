@@ -1,10 +1,10 @@
 **Yes.**
 
-There is an adapted version: [NagMap Reborn Leaflet](https://github.com/jocafamaka/nagmapReborn/leaflet).
+There is a version under development: [1.6.0-alpha](https://github.com/jocafamaka/nagmapReborn/tree/leaflet).
 
-This version uses the Leaflet library in conjunction with OpenStreetMap instead of the Google Maps API.
+This version allows you to choose between using the Leaflet library in conjunction with OpenStreetMap or the Google Maps API.
 
-It is worth mentioning that it is still in experimental phase and not recommended for use in production yet.
+It is worth mentioning that this version is still in experimental phase and is not recommended to use in production yet.
 
 ***
 
