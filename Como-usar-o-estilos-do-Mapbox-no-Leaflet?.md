@@ -62,4 +62,4 @@ $nagMapR_LeafletStyle = 'https://api.mapbox.com/styles/v1/***/***/tiles/256/{z}/
 
 _João Carlos._
 
-[See here](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-request-support%3F) in English.
+[See here](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-use-the-Mapbox-styles-on-Leaflet%3F) in English.
