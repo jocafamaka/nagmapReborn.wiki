@@ -12,4 +12,4 @@ $nagMapR_Mapkey
 
 _João Carlos._
 
-[Veja aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Eu-posso-usar-o-NagMap-Reborn-sem-uma-chave-de-API%3F-(Google-Maps-API)) em Português.
+[Veja aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Eu-posso-usar-o-NagMap-Reborn-sem-uma-chave-de-API%3F-(Google-Maps)) em Português.
