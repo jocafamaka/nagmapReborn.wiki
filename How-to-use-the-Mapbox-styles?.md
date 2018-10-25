@@ -11,7 +11,7 @@ $nagMapR_MapAPI = 1;
 
 3. On the studio page, in the styles area you can create a new style based on an existing one.
 
-    * Select the 'More options' option:
+    * Select the 'More options':
 
 <kbd>
   <img src="https://i.imgur.com/XD634oI.png">
