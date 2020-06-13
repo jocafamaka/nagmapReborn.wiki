@@ -1,0 +1,71 @@
+## What has changed?
+
+Since version 2.0.0 the project has undergone a logical update in the way it works, the separation of front-end and back-end has been made, allowing greater organization, ease of maintenance and greater agility and scalability.
+
+Based on this update, modern development techniques were applied, because of this, the functional API of the project was changed, making it no longer compatible between v1.6.x and v2.x.x.
+
+## What changes needed?
+
+In order to migrate to version v2.x.x from a version v1.6.x some interventions are necessary, as follows:
+
+* **The pattern for indicating the latitude and longitude of hosts:**
+
+Where it used to be:
+```sh
+latlng: 66.174082,-13.119136
+```
+Must be changed to:
+```sh
+<latlng>66.174082,-13.119136</latlng>
+```
+**ATTENTION**: this information should remain in the 'notes' line, the complete line should look like this:
+```sh
+notes       <latlng>66.174082,-13.119136</latlng>
+```
+
+* **Configuration file:**
+
+The configuration file has been changed, now instead of using separate variables for each option, a single array is used for all definitions. The old configuration file is not compatible with this new version.
+
+It is recommended that the current <code>config.php</code> be renamed to <code>config.php.old</code> and that you create a new one based on <code>config.php.example</code> and define the necessary options.
+
+You should note that some options have been renamed, some have been removed and others added, here is the comparison between the options in v1.6.x and v2.x.x:
+
+| v1.6.x                   	| v2.x.x                               	|
+|--------------------------	|--------------------------------------	|
+| $nagios_cfg_file         	| general.cfg_file                     	|
+| $nagios_status_dat_file  	| general.status_file                  	|
+| $nagMapR_Debug           	| general.debug                        	|
+| $nagMapR_MapCentre       	| map.centre                           	|
+| $nagMapR_MapZoom         	| map.zoom                             	|
+| $nagMapR_LeafletStyle    	| map.style                            	|
+| $nagMapR_Lang            	| ngreborn.language                    	|
+| $nagMapR_FilterHostgroup 	| ngreborn.filter_hostgroup            	|
+| $nagMapR_FilterService   	| ngreborn.filter_service              	|
+| $nagMapR_ChangesBarMode  	| ngreborn.changes_bar.mode            	|
+| $nagMapR_ChangesBarSize  	| ngreborn.changes_bar.size            	|
+| $nagMapR_FontSize        	| ngreborn.changes_bar.font_size       	|
+| $nagMapR_BarFilter       	| ngreborn.changes_bar.filter          	|
+| X                        	| ngreborn.priorities.unknown          	|
+| X                        	| ngreborn.priorities.up               	|
+| X                        	| ngreborn.priorities.warning          	|
+| X                        	| ngreborn.priorities.critical         	|
+| X                        	| ngreborn.priorities.down             	|
+| $nagMapR_DateFormat      	| X _(Now it's based on the language)_ 	|
+| $nagMapR_PlaySound       	| ngreborn.play_sound                  	|
+| $nagMapR_IconStyle       	| ngreborn.icon_style                  	|
+| $nagMapR_Lines           	| ngreborn.lines                       	|
+| $nagMapR_TimeUpdate      	| ngreborn.time_update                 	|
+| $nagMapR_Reporting       	| ngreborn.reporting                   	|
+| $nagMapR_key             	| security.key                         	|
+| $nagMapR_useAuth         	| security.use_auth                    	|
+| $nagMapR_User            	| security.user                        	|
+| $nagMapR_UserKey         	| security.user_pass                   	|
+
+_*The explanation for each option is available in the file config.php.example_
+
+***
+
+_João Carlos._
+
+[Veja aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Migrando-da-v1.6.x-para-v2.x.x/) em Português.
