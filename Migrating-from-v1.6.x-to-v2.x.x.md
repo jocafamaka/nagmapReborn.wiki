@@ -31,36 +31,41 @@ It is recommended that the current <code>config.php</code> be renamed to <code>c
 
 You should note that some options have been renamed, some have been removed and others added, here is the comparison between the options in v1.6.x and v2.x.x:
 
-| v1.6.x                   	| v2.x.x                               	|
-|--------------------------	|--------------------------------------	|
-| $nagios_cfg_file         	| general.cfg_file                     	|
-| $nagios_status_dat_file  	| general.status_file                  	|
-| $nagMapR_Debug           	| general.debug                        	|
-| $nagMapR_MapCentre       	| map.centre                           	|
-| $nagMapR_MapZoom         	| map.zoom                             	|
-| $nagMapR_LeafletStyle    	| map.style                            	|
-| $nagMapR_Lang            	| ngreborn.language                    	|
-| $nagMapR_FilterHostgroup 	| ngreborn.filter_hostgroup            	|
-| $nagMapR_FilterService   	| ngreborn.filter_service              	|
-| $nagMapR_ChangesBarMode  	| ngreborn.changes_bar.mode            	|
-| $nagMapR_ChangesBarSize  	| ngreborn.changes_bar.size            	|
-| $nagMapR_FontSize        	| ngreborn.changes_bar.font_size       	|
-| $nagMapR_BarFilter       	| ngreborn.changes_bar.filter          	|
-| X                        	| ngreborn.priorities.unknown          	|
-| X                        	| ngreborn.priorities.up               	|
-| X                        	| ngreborn.priorities.warning          	|
-| X                        	| ngreborn.priorities.critical         	|
-| X                        	| ngreborn.priorities.down             	|
-| $nagMapR_DateFormat      	| X _(Now it's based on the language)_ 	|
-| $nagMapR_PlaySound       	| ngreborn.play_sound                  	|
-| $nagMapR_IconStyle       	| ngreborn.icon_style                  	|
-| $nagMapR_Lines           	| ngreborn.lines                       	|
-| $nagMapR_TimeUpdate      	| ngreborn.time_update                 	|
-| $nagMapR_Reporting       	| ngreborn.reporting                   	|
-| $nagMapR_key             	| security.key                         	|
-| $nagMapR_useAuth         	| security.use_auth                    	|
-| $nagMapR_User            	| security.user                        	|
-| $nagMapR_UserKey         	| security.user_pass                   	|
+| v1.6.x                   	| v2.x.x                                         	|
+|--------------------------	|------------------------------------------------	|
+| $nagios_cfg_file         	| general.cfg_file                               	|
+| $nagios_status_dat_file  	| general.status_file                            	|
+| $nagMapR_Debug           	| general.debug                                  	|
+| $nagMapR_IsNagios        	| X                                              	|
+| $nagMapR_MapAPI          	| X _(Google Maps API removed due to low usage)_ 	|
+| $nagMapR_MapCentre       	| map.centre                                     	|
+| $nagMapR_MapZoom         	| map.zoom                                       	|
+| $nagMapR_LeafletStyle    	| map.style                                      	|
+| $nagMapR_MapType         	| X                                              	|
+| $nagMapR_Mapkey          	| X                                              	|
+| $nagMapR_Lang            	| ngreborn.language                              	|
+| $nagMapR_FilterHostgroup 	| ngreborn.filter_hostgroup                      	|
+| $nagMapR_FilterService   	| ngreborn.filter_service                        	|
+| $nagMapR_ChangesBar      	| X _(Embedded in 'mode')_                       	|
+| $nagMapR_ChangesBarMode  	| ngreborn.changes_bar.mode                      	|
+| $nagMapR_ChangesBarSize  	| ngreborn.changes_bar.size                      	|
+| $nagMapR_FontSize        	| ngreborn.changes_bar.font_size                 	|
+| $nagMapR_BarFilter       	| ngreborn.changes_bar.filter                    	|
+| X                        	| ngreborn.priorities.unknown                    	|
+| X                        	| ngreborn.priorities.up                         	|
+| X                        	| ngreborn.priorities.warning                    	|
+| X                        	| ngreborn.priorities.critical                   	|
+| X                        	| ngreborn.priorities.down                       	|
+| $nagMapR_DateFormat      	| X _(Now it's based on the language)_           	|
+| $nagMapR_PlaySound       	| ngreborn.play_sound                            	|
+| $nagMapR_IconStyle       	| ngreborn.icon_style                            	|
+| $nagMapR_Lines           	| ngreborn.lines                                 	|
+| $nagMapR_TimeUpdate      	| ngreborn.time_update                           	|
+| $nagMapR_Reporting       	| ngreborn.reporting                             	|
+| $nagMapR_key             	| security.key                                   	|
+| $nagMapR_useAuth         	| security.use_auth                              	|
+| $nagMapR_User            	| security.user                                  	|
+| $nagMapR_UserKey         	| security.user_pass                             	|
 
 _*The explanation for each option is available in the file config.php.example_
 
