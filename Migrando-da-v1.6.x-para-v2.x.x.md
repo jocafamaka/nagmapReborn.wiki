@@ -2,7 +2,7 @@
 
 A partir da versão 2.0.0 o projeto sofreu uma atualização logica em sua forma de funcionamento, foi realizada a separação de front-end e back-end possibilitando maior organização, facilidade de manutenção e maior agilidade e escalabilidade.
 
-Com base nessa atualização foram aplicadas técnicas mais modernas de desenvolvimento, por conta disso, a API funcional do projeto foi alterada, fazendo com que não exista mais compatibilidade entre v1.6.x e v2.x.x;
+Com base nessa atualização foram aplicadas técnicas mais modernas de desenvolvimento, por conta disso, a API funcional do projeto foi alterada, fazendo com que não exista mais compatibilidade entre v1.6.x e v2.x.x.
 
 ## Quais alterações necessárias?
 
@@ -68,4 +68,4 @@ _*A explicação para cada opção esta disponível no arquivo config.php.exampl
 
 _João Carlos._
 
-[See here](https://github.com/jocafamaka/nagmapReborn/wiki/) in English.
+[See here](https://github.com/jocafamaka/nagmapReborn/wiki/Migrating-from-v1.6.x-to-v2.x.x) in English.
