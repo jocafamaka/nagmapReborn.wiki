@@ -63,6 +63,7 @@ Você deve notar que algumas opções mudaram de nome, algumas foram removidas e
 | $nagMapR_TimeUpdate      	| ngreborn.time_update                        	|
 | $nagMapR_Reporting       	| ngreborn.reporting                          	|
 | $nagMapR_key             	| security.key                                	|
+| X                        	| security.allow_overwrite                     	|
 | $nagMapR_useAuth         	| security.use_auth                           	|
 | $nagMapR_User            	| security.user                               	|
 | $nagMapR_UserKey         	| security.user_pass                          	|
