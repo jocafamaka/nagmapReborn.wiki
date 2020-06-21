@@ -58,7 +58,8 @@ You should note that some options have been renamed, some have been removed and 
 | X                        	| ngreborn.priorities.down                       	|
 | $nagMapR_DateFormat      	| X _(Now it's based on the language)_           	|
 | $nagMapR_PlaySound       	| ngreborn.play_sound                            	|
-| $nagMapR_IconStyle       	| ngreborn.icon_style                            	|
+| X                        	| ngreborn.update_animation                       	|
+| $nagMapR_IconStyle       	| ngreborn.default_icon_style                          	|
 | $nagMapR_Lines           	| ngreborn.lines                                 	|
 | $nagMapR_TimeUpdate      	| ngreborn.time_update                           	|
 | $nagMapR_Reporting       	| ngreborn.reporting                             	|
