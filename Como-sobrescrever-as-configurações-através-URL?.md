@@ -52,3 +52,5 @@ Dessa forma o mapa gerado estaria limitado ao Grupo de Hosts "ROUTERS", com o í
 ***
 
 _João Ribeiro._
+
+[See here](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-override-the-settings-via-URL%3F/) in English.
