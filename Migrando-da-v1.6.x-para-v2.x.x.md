@@ -11,15 +11,15 @@ Para migrar para versão v2.x.x a partir de uma versão v1.6.x são necessárias
 * **O padrão de indicação da latitude e longitude dos hosts:**
 
 Onde antes se configurava:
-```sh
+```
 latlng: 66.174082,-13.119136
 ```
 Deve ser alterado para:
-```sh
+```
 <latlng>66.174082,-13.119136</latlng>
 ```
 **ATENÇÃO**: essa informação deve continuar na linha de 'notes', a linha deve ficar dessa forma:
-```sh
+```
 notes       <latlng>66.174082,-13.119136</latlng>
 ```
 
