@@ -52,3 +52,5 @@ In this way the map generated would be limited to the "ROUTERS" Host Group, with
 ***
 
 _João Ribeiro._
+
+[Veja aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Como-sobrescrever-as-configura%C3%A7%C3%B5es-atrav%C3%A9s-URL%3F/) em Português.
