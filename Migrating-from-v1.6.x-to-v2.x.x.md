@@ -27,7 +27,9 @@ notes       <latlng>66.174082,-13.119136</latlng>
 
 The configuration file has been changed, now instead of using separate variables for each option, a single array is used for all definitions. The old configuration file is not compatible with this new version.
 
-It is recommended that the current <code>config.php</code> be renamed to <code>config.php.old</code> and that you create a new one based on <code>config.php.example</code> and define the necessary options.
+Making it necessary to transcribe your settings to the new format. To assist in this task, the [Migration Tool](https://nagmapreborn.online/migrate) was created, which transcribes the configuration file saving your options and avoiding manual transcription.
+
+After accessing, just paste your current settings and press migrate then the configuration in the new pattern will be generated.
 
 You should note that some options have been renamed, some have been removed and others added, here is the comparison between the options in v1.6.x and v2.x.x:
 
