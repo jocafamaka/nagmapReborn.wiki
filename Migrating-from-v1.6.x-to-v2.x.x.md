@@ -11,15 +11,15 @@ In order to migrate to version v2.x.x from a version v1.6.x some interventions a
 * **The pattern for indicating the latitude and longitude of hosts:**
 
 Where it used to be:
-```sh
+```
 latlng: 66.174082,-13.119136
 ```
 Must be changed to:
-```sh
+```
 <latlng>66.174082,-13.119136</latlng>
 ```
 **ATTENTION**: this information should remain in the 'notes' line, the complete line should look like this:
-```sh
+```
 notes       <latlng>66.174082,-13.119136</latlng>
 ```
 
