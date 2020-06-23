@@ -27,7 +27,9 @@ notes       <latlng>66.174082,-13.119136</latlng>
 
 O arquivo de configurações foi alterado, agora ao invés de utilizar variáveis separada para cada opção é utilizado um array único para todas as definições. Dessa forma o antigo arquivo de configuração não é compatível com essa nova versão.
 
-Recomenda-se que o atual <code>config.php</code> seja renomeado para <code>config.php.old</code> e que você crie um novo baseado no <code>config.php.example</code> e faça a definição das opções necessárias.
+Fazendo necessário transcrever suas configurações para o novo formato. Para ajudar nessa tarefa, foi criada a [Ferramenta de Migração](https://nagmapreborn.online/migrate), que transcreve o arquivo de configuração, salvando suas opções e evitando a transcrição manual.
+
+Após o acesso, basta colar suas configurações atuais e pressionar migrar para que a configuração no novo padrão seja gerada.
 
 Você deve notar que algumas opções mudaram de nome, algumas foram removidas e outras adicionadas, segue o comparativo entre as opções da v1.6.x e v2.x.x:
 
