@@ -78,11 +78,11 @@ _*A explicação para cada opção esta disponível no arquivo config.php.exampl
 
 Junto com todas as melhorias tecnológicas também foram implementadas algumas funcionalidades novas.
 
-Alem da nova interface feita do zero e melhor desempenho do back-end, outras novidades que vale destacar são:
+Além da nova interface feita do zero e melhor desempenho do back-end, outras novidades que vale destacar são:
 
 * Novos estilos de ícones foram adicionados, agora com símbolos wi-fi e roteadores, para melhor representar o que esta sendo monitorado;
 * A possibilidade de criar estilos de ícones personalizados de forma nativa, você pode acompanhar aqui um [tutorial](https://github.com/jocafamaka/nagmapReborn/wiki/Como-criar-um-estilo-de-%C3%ADcone%3F);
-* Agorá é possível fazer a sobrescrita de parâmetros através da URL, assim provendo uma forma facilitada para quando se usa mais de um monitor ou monitora hostgroups diferentes ao mesmo tempo, você encontra um tutorial [aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Como-sobrescrever-as-configura%C3%A7%C3%B5es-atrav%C3%A9s-URL%3F);
+* Agora é possível fazer a sobrescrita de parâmetros através da URL, assim provendo uma forma facilitada para quando se usa mais de um monitor ou monitora hostgroups diferentes ao mesmo tempo, você encontra um tutorial [aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Como-sobrescrever-as-configura%C3%A7%C3%B5es-atrav%C3%A9s-URL%3F);
 
 ***
 
