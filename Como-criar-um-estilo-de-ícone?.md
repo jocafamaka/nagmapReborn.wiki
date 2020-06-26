@@ -101,3 +101,9 @@ Isso levaria a sobrescrita dos valores padrões pré calculados e os informados 
 Atualmente dentro de <code>icons.js</code> alem de **styles** existem outros dois nós principais, chamados **names** e **hostgroups** esses nós ainda não possuem a funcionalidade desenvolvida e foram mantidos para preservar a estrutura do arquivo, mas o uso dos mesmos se dará no futuro, para criação de pré definições de ícones dinâmicos baseados no nome e hostgroup dos hosts, viabilizando uma forma centralizada e facilitada de usar vários estilos de ícones ao mesmo tempo!
 
 A previsão é que essa funcionalidade esteja disponível na versão 2.0.1.
+
+***
+
+_João Carlos._
+
+[See here](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-create-an-icon-style%3F) in English.
