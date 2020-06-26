@@ -57,11 +57,13 @@ Então a URL completa gerada será: **./resources/icons/styles/new_style/Grey.pn
 
 ### Uso
 
-Uma vez essa definição tendo sido concluída com sucesso basta informar o nome do novo estilo no arquivo de configuração.
+Uma vez essa definição tendo sido concluída com sucesso* basta informar o nome do novo estilo no arquivo de configuração.
 
 ```PHP
 'default_icon_style' => "NOVO ESTILO",
 ```
+
+<sup>* Nesse site [jsonformatter](https://jsonformatter.curiousconcept.com/) você pode verificar se o arquivo permanece um JSON válido após as modificações!</sup>
 
 ## Avançado
 ### Parâmetros adicionais 
