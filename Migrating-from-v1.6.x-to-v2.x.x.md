@@ -73,6 +73,15 @@ You should note that some options have been renamed, some have been removed and 
 
 _*The explanation for each option is available in the file config.php.example_
 
+## Main news
+Along with all the technological improvements, some new features have also been implemented.
+
+Besides the new interface made from scratch and better back-end performance, other new features worth highlighting are:
+
+* New icon styles have been added, now with wi-fi symbols and routers, to better represent what is being monitored;
+* The possibility to create custom icon styles natively, you can follow a tutorial [here](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-create-an-icon-style%3F);
+* It is now possible to override parameters via the URL, thus providing an easy way for when using more than one monitor or monitoring different hostgroups at the same time, you can find a tutorial [here](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-override-the-settings-via-URL%3F);
+
 ***
 
 _João Carlos._
