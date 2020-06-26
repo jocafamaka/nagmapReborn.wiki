@@ -98,7 +98,7 @@ To override, it would be enough to define these parameters within the color numb
 This would override the pre-calculated default values ​​and the reported ones would be used!
 
 ## The other nodes
-Currently within <code>icons.js</code> in addition to **styles** there are two other main nodes, called names and hostgroups, these nodes do not yet have the functionality developed and have been maintained to preserve the file structure, but their use will occur in the future, for creating pre-definition of dynamic icons based on the name and hostgroup of the hosts, enabling a centralized and easy way to use several styles of icons at the same time!
+Currently within <code>icons.js</code> in addition to **styles** there are two other main nodes, called **names** and **hostgroups**, these nodes do not yet have the functionality developed and have been maintained to preserve the file structure, but their use will occur in the future, for creating pre-definition of dynamic icons based on the name and hostgroup of the hosts, enabling a centralized and easy way to use several styles of icons at the same time!
 
 This functionality is expected to be available in version 2.0.1
 
