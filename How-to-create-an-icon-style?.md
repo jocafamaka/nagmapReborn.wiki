@@ -101,3 +101,9 @@ This would override the pre-calculated default values ​​and the reported one
 Currently within <code>icons.js</code> in addition to **styles** there are two other main nodes, called names and hostgroups, these nodes do not yet have the functionality developed and have been maintained to preserve the file structure, but their use will occur in the future, for creating pre-definition of dynamic icons based on the name and hostgroup of the hosts, enabling a centralized and easy way to use several styles of icons at the same time!
 
 This functionality is expected to be available in version 2.0.1
+
+***
+
+_João Carlos._
+
+[Veja aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Como-criar-um-estilo-de-%C3%ADcone%3F) em Português.
