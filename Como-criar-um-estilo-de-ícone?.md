@@ -15,7 +15,7 @@ Todos eles seguem um mesmo **padrão de definição**, para que sejam válidos.
 Para criar um novo estilo é necessário que seja criado um novo nó dentro de 'styles' seguindo esse formato:
 
 ```js
-"NOVO ESTILO": {
+"NOVO_ESTILO": {
     "grey": {
         "iconUrl": "URL DA IMAGEM",
         "iconSize": [LARGURA, ALTURA]
@@ -60,7 +60,7 @@ Então a URL completa gerada será: **./resources/icons/styles/new_style/Grey.pn
 Uma vez essa definição tendo sido concluída com sucesso* basta informar o nome do novo estilo no arquivo de configuração.
 
 ```PHP
-'default_icon_style' => "NOVO ESTILO",
+'default_icon_style' => "NOVO_ESTILO",
 ```
 
 <sup>* Nesse site [jsonformatter](https://jsonformatter.curiousconcept.com/) você pode verificar se o arquivo permanece um JSON válido após as modificações!</sup>
@@ -75,7 +75,7 @@ Mas se necessário você pode sobrescrever essas definições, bastando somente 
 
 Enquanto os valores padrões gerados para quando somente definido iconSize:
 ```
-"NOVO ESTILO": {
+"NOVO_ESTILO": {
     "grey": {
         "iconUrl": "new_style/Green.png",
         "iconSize": [29, 43]
@@ -86,7 +86,7 @@ Seriam, para **iconAnchor** = [14, 44] e **popupAnchor** = [0, -44];
 
 Para sobrescrever bastaria definir esses parâmetros dentro do no da cor, dessa forma:
 ```
-"NOVO ESTILO": {
+"NOVO_ESTILO": {
     "grey": {
         "iconUrl": "new_style/Green.png",
         "iconSize": [29, 43],
