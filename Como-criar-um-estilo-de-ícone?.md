@@ -17,23 +17,23 @@ Para criar um novo estilo é necessário que seja criado um novo nó dentro de '
 ```js
 "NOVO_ESTILO": {
     "grey": {
-        "iconUrl": "URL DA IMAGEM",
+        "iconUrl": "URL_DA_IMAGEM",
         "iconSize": [LARGURA, ALTURA]
     },
     "green": {
-        "iconUrl": "URL DA IMAGEM",
+        "iconUrl": "URL_DA_IMAGEM",
         "iconSize": [LARGURA, ALTURA]
     },
     "yellow": {
-        "iconUrl": "URL DA IMAGEM",
+        "iconUrl": "URL_DA_IMAGEM",
         "iconSize": [LARGURA, ALTURA]
     },
     "orange": {
-        "iconUrl": "URL DA IMAGEM",
+        "iconUrl": "URL_DA_IMAGEM",
         "iconSize": [LARGURA, ALTURA]
     },
     "red": {
-        "iconUrl": "URL DA IMAGEM",
+        "iconUrl": "URL_DA_IMAGEM",
         "iconSize": [LARGURA, ALTURA]
     }
 },
