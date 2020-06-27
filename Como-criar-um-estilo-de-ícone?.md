@@ -68,7 +68,7 @@ Uma vez essa definição tendo sido concluída com sucesso* basta informar o nom
 ## Avançado
 ### Parâmetros adicionais 
 Por padrão tendo a largura e comprimento (iconSize) o projeto automaticamente calculara as informações relativas ao alinhamento do ícone (iconAnchor) e posição do pop-up (popupAnchor) seguindo essas regras:
-* Alinhamento do icon (iconAnchor): **[LARGURA/2, (ALTURA+1)]**, dessa forma o ícone se posiciona acima do ponto definido no mapa;
+* Alinhamento do ícone (iconAnchor): **[LARGURA/2, (ALTURA+1)]**, dessa forma o ícone se posiciona acima do ponto definido no mapa;
 * Posição do pop-up (popupAnchor): **[0, -(ALTURA+1)]**, esse parâmetro parte do ponto definido no alinhamento do ícone, dessa forma o pop-up se posiciona acima do ícone;
 
 Mas se necessário você pode sobrescrever essas definições, bastando somente adicionar os parâmetros dentro da definição de cada cor.
