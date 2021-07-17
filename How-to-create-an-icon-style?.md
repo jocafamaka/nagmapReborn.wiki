@@ -69,8 +69,8 @@ Once this definition has been successfully completed*, just enter the name of th
 ### Additional parameters
 By default having the width and height (iconSize) the project will automatically calculate the information related to the alignment of the icon (iconAnchor) and position of the pop-up (popupAnchor) following these rules:
 
-* Icon alignment (iconAnchor): **[WIDTH/2, (HEIGHT+1)]**, so the icon is positioned above the point defined on the map;
-* Pop-up position (popupAnchor): **[0, -(HEIGHT+1)]**, this parameter starts from the point defined in the icon's alignment, so the pop-up is positioned above the icon;
+* Icon alignment (iconAnchor): **[WIDTH/2, (HEIGHT-1)]**, so the icon is positioned above the point defined on the map;
+* Pop-up position (popupAnchor): **[0, -(HEIGHT-1)]**, this parameter starts from the point defined in the icon's alignment, so the pop-up is positioned above the icon;
 
 But if necessary you can override these definitions, just add the parameters within the definition of each color.
 
