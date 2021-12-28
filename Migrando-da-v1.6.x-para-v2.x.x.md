@@ -27,7 +27,7 @@ notes       <latlng>66.174082,-13.119136</latlng>
 
 O arquivo de configurações foi alterado, agora ao invés de utilizar variáveis separada para cada opção é utilizado um array único para todas as definições. Dessa forma o antigo arquivo de configuração não é compatível com essa nova versão.
 
-Fazendo necessário transcrever suas configurações para o novo formato. Para ajudar nessa tarefa, foi criada a [Ferramenta de Migração](https://ngreborn.online/migrate), que transcreve o arquivo de configuração, salvando suas opções e evitando a transcrição manual.
+Fazendo necessário transcrever suas configurações para o novo formato. Para ajudar nessa tarefa, foi criada a [Ferramenta de Migração](https://ngreborn.site/migrate), que transcreve o arquivo de configuração, salvando suas opções e evitando a transcrição manual.
 
 Após o acesso, basta colar suas configurações atuais e pressionar migrar para que a configuração no novo padrão seja gerada.
 
