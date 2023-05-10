@@ -99,10 +99,68 @@ To override, it would be enough to define these parameters within the color numb
 
 This would override the pre-calculated default values ​​and the reported ones would be used!
 
-## The other nodes
-Currently within <code>icons.js</code> in addition to **styles** there are two other main nodes, called **names** and **hostgroups**, these nodes do not yet have the functionality developed and have been maintained to preserve the file structure, but their use will occur in the future, for creating pre-definition of dynamic icons based on the name and hostgroup of the hosts, enabling a centralized and easy way to use several styles of icons at the same time!
+### Dynamic icons.
 
-This functionality is expected to be available in version 2.0.1
+Since version v2.0.1 it is possible to define dynamic icons based on the name or hostgroup of the hosts, thus allowing the use of more than one type of icon at the same time.
+
+Within the same file you will find the `names` and `hostgroups` nodes, through which dynamic definitions can be made.
+
+**Expected structure**
+
+Both nodes have the same expected structure:
+
+Where the key will be the name of a style, being able to give one of the pre-existing or customized styles, the value will be the exact name of a host or a hostgroup (each in its own node).
+
+```json
+    "names": {
+        "pre_existing_style_name": "Name of host"
+    },
+    
+    "hostgroups": {
+        "custom_style_name": "Name of hostgroup",
+    },
+```
+
+It is also possible to map multiple host names or hostgroups to each style using array notation `["value1", "value2"]`:
+```json
+    "names": {
+        "pre_existing_style_name": ["Name of host", "Name of other host"]
+    }
+```
+
+**Real life usage example:**
+
+Let's say I have 5 hostgroups in the settings, namely: `servers-xyz`, `routers-a`, `routers-b`, `hotspot-d` and another one (of irreverent name for the example).
+
+And one of the hosts in the servers hostgroup has the name `Main-server`.
+
+Based on that, let's say I want to display each one with its specific icon style, as below:
+
+| Name                    | Style              |
+|-------------------------|--------------------|
+| `servers-xyz` hostgroup | server             |
+| `Main-server` host name | server_border_dark |
+| `routers-a` hostgroup   | router             |
+| `routers-a` hostgroup   | router             |
+| `hostspot-d` hostgroup  | wifi               |
+
+In this case, the nodes would look like this:
+```json
+    "names": {
+        "server_border_dark": "Main-server"
+    },
+    
+    "hostgroups": {
+        "server": "servers-xyz",
+        "router": ["routers-a", "routers-b"],
+        "wifi": "hotspot-d",
+    },
+```
+With this configuration each hostgroup would display its own icon, and the `Main-server` host would be the only one with a different icon within the `servers-xyz` hostgroup because it has a name-based setting that overrides the hostgroup's style.
+
+Also note that there are two groups for routers and these were mapped using array notation passing the name of the two groups.
+
+All groups and hosts that do not have a configuration defined here will display the default icon defined in the configuration file, like the fifth unnamed group in our example.
 
 ***
 
