@@ -6,8 +6,8 @@
 * [(EN-US) Migrating from v1.6.x to v2.x.x](https://github.com/jocafamaka/nagmapReborn/wiki/Migrating-from-v1.6.x-to-v2.x.x)
 * [(PT-BR) Como sobrescrever as configurações através URL?](https://github.com/jocafamaka/nagmapReborn/wiki/Como-sobrescrever-as-configura%C3%A7%C3%B5es-atrav%C3%A9s-URL%3F/)
 * [(EN-US) How to override the settings via URL?](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-override-the-settings-via-URL%3F/)
-* [(PT-BR) Como criar um estilo de ícone?](https://github.com/jocafamaka/nagmapReborn/wiki/Como-criar-um-estilo-de-%C3%ADcone%3F)
-* [(EN-US) How to create an icon style?](https://github.com/jocafamaka/nagmapReborn/wiki/How-to-create-an-icon-style%3F)
+* [(PT-BR) Sobre estilos de ícone](https://github.com/jocafamaka/nagmapReborn/wiki/Sobre-estilos-de-%C3%ADcone)
+* [(EN-US) About icon styles](https://github.com/jocafamaka/nagmapReborn/wiki/About-icon-styles)
 ***
 ### v1.x.x
 
