@@ -1,21 +1,19 @@
-How to create an icon style?
-
 In order to facilitate the customization of the project, a functionality was developed that allows the creation of personalized icons more easily and without direct integration with the project code.
 
-All functionality is concentrated in the <code>icons.json</code> file located at <code>./resources/icons/</code>.
+All functionality is concentrated in the <code>custom_icons.json</code> file located at <code>./resources/icons/</code>.
+
+**ATTENTION**: Never use the <code>icons.json</code> file to make these customizations, since this file can be overwritten in an eventual update.
 
 See more details about the JSON structure [here](https://www.w3schools.com/js/js_json_syntax.asp).
 
-The file contains 3 main nodes, namely **names**, **hostgroups** and **styles**, at this point we will focus on the node called **styles**, it is this node that contains the definition of the styles, all the keys contained in that node represent the name of a style, by default these are the styles that have already been defined: marker_retro, marker_shadow, marker_border, wifi_border_dark, wifi_border_light, router_border_dark, router_border_light.
-
-They all follow the same **definition pattern**, so that they are valid.
+The file contains 3 main nodes, namely **names**, **hostgroups** and **styles**, at this point we will focus on the node called **styles**, it is this node that contains the definition of the styles.
 
 ## Basic
 ### Definition
 To create a new style it is necessary to create a new node within 'styles' following this format:
 
 ```js
-"NEW_STYLE": {
+"NEW_STYLE_NAME": {
     "grey": {
         "iconUrl": "IMAGE_URL",
         "iconSize": [WIDTH, HEIGHT]
@@ -103,7 +101,7 @@ This would override the pre-calculated default values ​​and the reported one
 
 Since version v2.0.1 it is possible to define dynamic icons based on the name or hostgroup of the hosts, thus allowing the use of more than one type of icon at the same time.
 
-Within the same file you will find the `names` and `hostgroups` nodes, through which dynamic definitions can be made.
+Within the same <code>custom_icons.json</code> file you will find the `names` and `hostgroups` nodes, through which dynamic definitions can be made.
 
 **Expected structure**
 
