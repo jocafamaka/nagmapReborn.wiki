@@ -164,4 +164,4 @@ All groups and hosts that do not have a configuration defined here will display 
 
 _João Carlos._
 
-[Veja aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Como-criar-um-estilo-de-%C3%ADcone%3F) em Português.
+[Veja aqui](https://github.com/jocafamaka/nagmapReborn/wiki/Sobre-estilos-de-%C3%ADcone) em Português.
