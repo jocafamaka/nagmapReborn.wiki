@@ -6,11 +6,11 @@ All functionality is concentrated in the <code>custom_icons.json</code> file loc
 
 See more details about the JSON structure [here](https://www.w3schools.com/js/js_json_syntax.asp).
 
-The file contains 3 main nodes, namely **names**, **hostgroups** and **styles**, at this point we will focus on the node called **styles**, it is this node that contains the definition of the styles.
+The file contains 3 main nodes, namely `names`, `hostgroups` and `styles`, at this point we will focus on the node called `styles`, it is this node that contains the definition of the styles.
 
 ## Basic
 ### Definition
-To create a new style it is necessary to create a new node within 'styles' following this format:
+To create a new style it is necessary to create a new node within `styles` following this format:
 
 ```js
 "NEW_STYLE_NAME": {
@@ -58,7 +58,7 @@ Then the full URL generated will be: **./resources/icons/styles/new_style/Grey.p
 Once this definition has been successfully completed*, just enter the name of the new style in the configuration file.
 
 ```PHP
-'default_icon_style' => "NEW_STYLE",
+'default_icon_style' => "NEW_STYLE_NAME",
 ```
 
 <sup>* On this website [jsonformatter](https://jsonformatter.curiousconcept.com/) you can check if the file remains a valid JSON after the modifications! </sup>
@@ -74,7 +74,7 @@ But if necessary you can override these definitions, just add the parameters wit
 
 While the default values ​​generated for when only iconSize is defined:
 ```
-"NEW_STYLE": {
+"NEW_STYLE_NAME": {
     "grey": {
         "iconUrl": "new_style/Green.png",
         "iconSize": [29, 43]
@@ -85,7 +85,7 @@ They would be, for **iconAnchor** = [14, 44] and **popupAnchor** = [0, -44];
 
 To override, it would be enough to define these parameters within the color number, as follows:
 ```
-"NEW_STYLE": {
+"NEW_STYLE_NAME": {
     "grey": {
         "iconUrl": "new_style/Green.png",
         "iconSize": [29, 43],
@@ -99,7 +99,7 @@ This would override the pre-calculated default values ​​and the reported one
 
 ### Dynamic icons.
 
-Since version v2.0.1 it is possible to define dynamic icons based on the name or hostgroup of the hosts, thus allowing the use of more than one type of icon at the same time.
+Since version 2.1.0 it is possible to define dynamic icons based on the name or hostgroup of the hosts, thus allowing the use of more than one style of icon at the same time.
 
 Within the same <code>custom_icons.json</code> file you will find the `names` and `hostgroups` nodes, through which dynamic definitions can be made.
 
@@ -130,7 +130,7 @@ It is also possible to map multiple host names or hostgroups to each style using
 
 Let's say I have 5 hostgroups in the settings, namely: `servers-xyz`, `routers-a`, `routers-b`, `hotspot-d` and another one (of irreverent name for the example).
 
-And one of the hosts in the servers hostgroup has the name `Main-server`.
+And one of the hosts in the `servers-xyz` hostgroup has the name `Main-server`.
 
 Based on that, let's say I want to display each one with its specific icon style, as below:
 
