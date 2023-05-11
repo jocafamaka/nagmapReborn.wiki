@@ -27,7 +27,7 @@ notes       <latlng>66.174082,-13.119136</latlng>
 
 The configuration file has been changed, now instead of using separate variables for each option, a single array is used for all definitions. The old configuration file is not compatible with this new version.
 
-Making it necessary to transcribe your settings to the new format. To assist in this task, the [Migration Tool](https://ngreborn.site/migrate) was created, which transcribes the configuration file saving your options and avoiding manual transcription.
+Making it necessary to transcribe your settings to the new format. To assist in this task, the [Migration Tool](https://ngreborn.online/migrate) was created, which transcribes the configuration file saving your options and avoiding manual transcription.
 
 After accessing, just paste your current settings and press migrate then the configuration in the new pattern will be generated.
 
